@@ -1,0 +1,51 @@
+Order ID,Order Date,Region,Category,Sub-Category,Quantity,Sales,Profit
+1001,01-01-2024,East,Furniture,Chair,2,450,60
+1002,02-01-2024,West,Technology,Laptop,1,1200,220
+1003,03-01-2024,South,Office Supplies,Paper,5,180,30
+1004,04-01-2024,North,Furniture,Table,1,650,90
+1005,05-01-2024,East,Technology,Phone,2,850,150
+1006,06-01-2024,West,Office Supplies,Pen,10,120,25
+1007,07-01-2024,South,Furniture,Sofa,1,1400,250
+1008,08-01-2024,North,Technology,Monitor,2,700,120
+1009,09-01-2024,East,Office Supplies,Binder,6,210,40
+1010,10-01-2024,West,Furniture,Bookcase,1,900,170
+1011,11-01-2024,South,Technology,Keyboard,3,240,45
+1012,12-01-2024,North,Office Supplies,Notebook,8,320,55
+1013,13-01-2024,East,Furniture,Desk,1,800,140
+1014,14-01-2024,West,Technology,Mouse,4,180,35
+1015,15-01-2024,South,Office Supplies,Stapler,2,90,15
+1016,16-01-2024,North,Furniture,Cabinet,1,950,180
+1017,17-01-2024,East,Technology,Printer,1,650,110
+1018,18-01-2024,West,Office Supplies,Envelope,12,140,20
+1019,19-01-2024,South,Furniture,Chair,3,600,95
+1020,20-01-2024,North,Technology,Tablet,2,980,180
+1021,21-01-2024,East,Office Supplies,File,7,250,42
+1022,22-01-2024,West,Furniture,Table,2,1150,210
+1023,23-01-2024,South,Technology,Speaker,2,430,70
+1024,24-01-2024,North,Office Supplies,Paper,9,310,50
+1025,25-01-2024,East,Furniture,Shelf,1,720,120
+1026,26-01-2024,West,Technology,Phone,1,780,130
+1027,27-01-2024,South,Office Supplies,Marker,6,150,28
+1028,28-01-2024,North,Furniture,Desk,2,1050,190
+1029,29-01-2024,East,Technology,Laptop,1,1350,260
+1030,30-01-2024,West,Office Supplies,Pen,15,180,32
+1031,31-01-2024,South,Furniture,Sofa,1,1650,320
+1032,01-02-2024,North,Technology,Monitor,2,760,135
+1033,02-02-2024,East,Office Supplies,Notebook,10,410,70
+1034,03-02-2024,West,Furniture,Chair,4,840,150
+1035,04-02-2024,South,Technology,Mouse,5,230,45
+1036,05-02-2024,North,Office Supplies,Binder,8,290,48
+1037,06-02-2024,East,Furniture,Table,1,690,110
+1038,07-02-2024,West,Technology,Printer,1,710,120
+1039,08-02-2024,South,Office Supplies,Paper,6,260,44
+1040,09-02-2024,North,Furniture,Cabinet,1,980,175
+1041,10-02-2024,East,Technology,Tablet,2,1020,185
+1042,11-02-2024,West,Office Supplies,Envelope,10,160,24
+1043,12-02-2024,South,Furniture,Bookcase,1,890,165
+1044,13-02-2024,North,Technology,Keyboard,4,310,58
+1045,14-02-2024,East,Office Supplies,Stapler,3,110,18
+1046,15-02-2024,West,Furniture,Desk,2,1180,215
+1047,16-02-2024,South,Technology,Phone,3,1260,240
+1048,17-02-2024,North,Office Supplies,Marker,9,190,30
+1049,18-02-2024,East,Furniture,Chair,2,520,82
+1050,19-02-2024,West,Technology,Laptop,1,1450,
